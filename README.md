@@ -2,68 +2,59 @@
 
 *A Computer Engineer specializing in Artificial Intelligence, Data Science, and Data Engineering.*
 
-🎓 **Atatürk University** BSc in Computer Engineering | MSc Student in AI
+🎓 **B.Sc. in Computer Engineering** — Atatürk University | **M.Sc. in Artificial Intelligence** — Erzurum Technical University
 
 ---
 
 ### 💻 About Me
-
-* 🎓 I hold a Bachelor's degree in Computer Engineering from Atatürk University.
-* 🤖 I am currently pursuing my Master's degree in Artificial Intelligence at Erzurum Technical University.
-* 💡 My main areas of interest include **Data Science, Data Engineering, Machine Learning, Deep Learning (CNN), and Signal Processing (EEG & RF)**.
-* 🌍 I enjoy transforming academic research into practical software solutions and building robust data pipelines.
-* 🔬 Currently, I am writing an academic paper on EEG signal processing using PhysioNet/DEAP datasets and developing my mobile puzzle game called "Sugarnaut".
+- 🎓 I hold a Bachelor's degree in Computer Engineering from **Atatürk University** and a Master's degree in Artificial Intelligence from **Erzurum Technical University**.
+- 💡 My main areas of focus include **Artificial Intelligence, Data Science, Data Engineering, Deep Learning, Explainable AI (XAI), Generative AI (LLM/RAG), and Signal Processing (EEG & RF)**.
+- 🌐 I enjoy transforming academic research into end-to-end software systems and scalable data pipelines.
+- 📄 Published research at **ICEEECS 2026** (*SETSCI Conference Proceedings*, Vol. 26) on domain-adaptive EEG decoding and LLM-RAG-driven proactive VR adaptation.
 
 ---
 
 ### ⚙️ Tech Stack
 
-#### 💻 Programming Languages
+**Programming Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
-</p>
+**AI, Data Engineering & Tools**  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 
-#### ⚙️ Tools & Technologies
+---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=Keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="Spark" />
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Airflow" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat&logo=unity&logoColor=white" alt="Unity" />
-</p>
+### 📄 Publications
+- **Sanal Gerçeklik Tabanlı Beyin-Bilgisayar Arayüzlerinde Alan Uyarlamalı Derin Öğrenme ve LLM-RAG Destekli Proaktif Çevresel Adaptasyon** — *ICEEECS 2026, SETSCI Conference Proceedings, Vol. 26* ([DOI: 10.36287/setsci.26.24.0151](https://doi.org/10.36287/setsci.26.24.0151))
 
 ---
 
 ### 🏆 Projects
+- 🧠 **Hybrid BCI-VR Framework (M.Sc. Thesis):** A 3-layer neuroadaptive VR system combining domain-adaptive deep learning (EEGNet+DANN, ShallowConvNet), 5 XAI methods (SHAP, IG, LRP, Occlusion, PFI), cross-domain VR transfer (VREEG), and an LLM+RAG agent driving Unity 3D via TCP/IP.
+- 🏥 **Brain Tumor Detector:** A CNN-based system for detecting brain tumors from MRI scans, deployed across Desktop, Web (Streamlit), and Mobile applications.
+- 📡 **HackRF One Spectrum Analysis:** A Python-based SDR tool utilizing HackRF One to scan frequency ranges and detect dB anomalies in real time.
+- 🔄 **E-Commerce ETL Pipeline:** A data engineering workflow leveraging Apache Spark for distributed processing and Apache Airflow for orchestration.
+- 💊 **Drug Prediction System:** A machine learning pipeline predicting suitable medications based on clinical attributes.
+- 🎮 **Sugarnaut (Mobile Game):** An end-to-end Unity (C#) mobile puzzle game featuring custom mechanics and level design.
 
-* 📈 **EEG Signal Processing & Classification:** Analyzing PhysioNet and DEAP datasets using deep learning models (such as EEGNet) for signal classification.
-* 🧠 **Brain Tumor Detector:** A deep learning (CNN) based system for detecting brain tumors from MRI scans, integrated into Desktop, Web (Streamlit), and Mobile applications.
-* 📻 **HackRF One Spectrum Analysis:** A Python-based project utilizing HackRF One to listen to specific frequency ranges and detect dB anomalies.
-* 🎮 **Sugarnaut (Mobile Game):** An end-to-end mobile puzzle game development process involving mechanics, level design, and debugging.
-* 💊 **Drug Prediction System:** A machine learning model predicting the appropriate medication based on age, gender, and blood metrics using a Kaggle dataset.
-* 🔄 **E-Commerce ETL Pipeline:** A data engineering pipeline using Apache Spark for data processing and Apache Airflow for workflow orchestration.
 ---
 
 ### 📫 Let's Connect
-
 * 📩 Email: [tekinalparslan2534@gmail.com](mailto:tekinalparslan2534@gmail.com)
 * 💼 [LinkedIn](https://www.linkedin.com/in/gültekin-alparslan-45142723a/)
-
----
-
-### 📊 GitHub Stats
-
-[![stats](https://github-readme-stats.vercel.app/api?username=ALPARSLANGultekin&show_icons=true&theme=radical&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-[![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ALPARSLANGultekin&layout=compact&theme=radical&v=1)](https://github.com/anuraghazra/github-readme-stats)
+* 🆔 [ORCID](https://orcid.org/my-orcid?orcid=0009-0000-5665-0588)
 
 ---
 

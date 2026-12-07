@@ -37,7 +37,7 @@
 ---
 
 ### 📄 Publications
-- **Sanal Gerçeklik Tabanlı Beyin-Bilgisayar Arayüzlerinde Alan Uyarlamalı Derin Öğrenme ve LLM-RAG Destekli Proaktif Çevresel Adaptasyon** — *ICEEECS 2026, SETSCI Conference Proceedings, Vol. 26* ([DOI: 10.36287/setsci.26.24.0151](https://doi.org/10.36287/setsci.26.24.0151))
+- **Sanal Gerçeklik Tabanlı Beyin-Bilgisayar Arayüzlerinde Alan Uyarlamalı Derin Öğrenme ve LLM-RAG Destekli Proaktif Çevresel Adaptasyon** — *ICEEECS 2026, SETSCI Conference Proceedings*, Vol. 26 ([DOI: 10.36287/setsci.26.24.0151](https://www.set-science.com/a/566880b7-aabb-4dda-962a-8769c20b4b10))
 
 ---
 
